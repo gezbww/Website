@@ -1,7 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+:root { --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Songti SC", "Noto Serif SC", serif; --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
 
 body, td, th, tr, p, a, li {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: var(--serif);
   font-size: 14px;
 }
 
@@ -222,3 +222,24 @@ strong { font-size: 14px; }
   .section-title td { padding: 20px 14px 10px; }
   .list-block { padding-right: 12px; }
 }
+
+/* Typography matched to the reference homepage. */
+body { color: #1b1b19; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+body, td, th, tr, p, a, li { font-size: 16px; }
+strong { font-size: inherit; font-weight: 600; }
+.bio p, .item-copy, .list-block { line-height: 1.7; }
+.name { font-size: 38px; font-weight: 600; letter-spacing: -.02em; }
+.heading { font-size: 20px; font-weight: 600; letter-spacing: .01em; }
+.paper-title { font-size: 16px; font-weight: 600; line-height: 1.42; }
+.authors { font-size: 14px; line-height: 1.6; color: #6f6f69; }
+.paper-desc { font-size: 14px; line-height: 1.68; color: #6f6f69; }
+.section-note, .venue, .logo-frame span { font-family: var(--mono); }
+a { color: inherit; text-decoration: underline; text-decoration-color: #cfcbc0; text-underline-offset: 3px; }
+a:hover, a:focus { color: #8a4b12; text-decoration: underline; }
+.paper-title { text-decoration-color: transparent; }
+.visitor-stats { margin: 30px 20px 0; padding-top: 22px; border-top: 1px solid #e8e6e1; text-align: center; }
+.visitor-stats h2 { font-size: 20px; font-weight: 600; }
+.visitor-stats img { max-width: 100%; height: auto; border: 0; }
+.visitor-stats p { font-family: var(--mono); font-size: 12px; color: #6f6f69; }
+/* Preserve the complete architecture diagrams without cropping. */
+.paper-image.framework-image { object-fit: contain; background: #fff; }
